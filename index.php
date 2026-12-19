@@ -45,7 +45,7 @@ if (!empty($d)): ?>
         </p>
     </div>
     <div class="foto-kos">
-        <img src="uploads/kos.webp" alt="Ilustrasi Kosan Acumalaka" loading="lazy">
+        <img src="assets/kos.webp" alt="Ilustrasi Kosan Acumalaka" loading="lazy">
     </div>
   </section>
 
