@@ -46,7 +46,7 @@ a {
 .wrap {
   max-width: 1080px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0;
 }
 
 .nav {
@@ -114,7 +114,8 @@ main {
   color: #fff;
   border-radius: 22px;
   padding: 44px 36px;
-  margin-bottom: 28px;
+  margin-bottom: 40px;
+
 }
 
 .hero h1 {
@@ -199,7 +200,7 @@ main {
 }
 
 .pad {
-  padding: 20px;
+  padding: 20px;  
 }
 
 .photo {
@@ -210,6 +211,7 @@ main {
   color: var(--teal);
   font-weight: 700;
   position: relative;
+  height: 200px;
 }
 
 .photo img {
@@ -512,6 +514,7 @@ section.hero.hero-grid {
   align-items: center;          /* sejajar tengah secara vertikal */
   justify-content: space-between; /* teks di kiri, foto di kanan */
   gap: 32px;
+  margin-top: 50px;
 }
 
 .hero-text {
@@ -549,3 +552,4 @@ section.hero.hero-grid {
     height: 220px;
   }
 }
+

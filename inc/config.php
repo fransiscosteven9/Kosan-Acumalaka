@@ -1,9 +1,8 @@
 <?php
-// Konfigurasi, koneksi database, dan fungsi bantuan aplikasi.
 session_start();
 date_default_timezone_set('Asia/Jakarta');
 
-const JATUH_TEMPO = 10; // Tanggal jatuh tempo setiap bulan.
+const JATUH_TEMPO = 10; 
 
 try {
     $pdo = new PDO(
@@ -19,7 +18,6 @@ try {
     exit('Koneksi database gagal. Nyalakan MySQL di XAMPP dan impor database.sql.');
 }
 
-// Token CSRF dibuat sekali untuk setiap sesi.
 if (empty($_SESSION['t'])) {
     $_SESSION['t'] = bin2hex(random_bytes(16));
 }
@@ -95,7 +93,6 @@ function jatuh_tempo($month)
     return date('d/m/Y', strtotime($month . '-' . $day));
 }
 
-// Tagihan berstatus "belum" yang melewati jatuh tempo menjadi "terlambat".
 function tandai_terlambat(PDO $pdo)
 {
     $day = sprintf('%02d', JATUH_TEMPO);
@@ -108,7 +105,6 @@ function tandai_terlambat(PDO $pdo)
     $pdo->exec($sql);
 }
 
-// Unggah aman: tipe berkas diperiksa dari isi, maksimal 2 MB, dan nama dibuat acak.
 function upload($file, array $allowedTypes)
 {
     if (!$file || ($file['error'] ?? UPLOAD_ERR_NO_FILE) === UPLOAD_ERR_NO_FILE) {
